@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOYA — Luxury Expeditions | Curated Journeys for the Discerning Traveler</title>
+  <meta name="description" content="VOYA crafts ultra-luxury, bespoke travel experiences across 60+ countries. Private islands, safari glamping, alpine chalets — designed exclusively for you." />
+  <meta property="og:title" content="VOYA — Luxury Expeditions" />
+  <meta property="og:description" content="Ultra-luxury, bespoke travel experiences across 60+ countries. Private islands, safari glamping, alpine chalets — designed for you." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════ SCROLL PROGRESS BAR ══════════════════ -->
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <!-- ══════════════════ NAVBAR ══════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-v">V</span><span class="logo-rest">OYA</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#journeys">Journeys</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#process">How It Works</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+      </ul>
+      <a href="#inquiry" class="nav-cta">
+        <span>Begin Your Journey</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg" id="heroBg">
+      <img
+        src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=1920&q=90&auto=format&fit=crop"
+        alt="Luxury destination"
+        class="hero-img"
+        id="heroImg"
+      />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating luxury badges -->
+    <div class="hero-badge-tl badge-float">
+      <i class="fas fa-gem"></i>
+      <span>Private Concierge</span>
+    </div>
+    <div class="hero-badge-tr badge-float">
+      <i class="fas fa-plane"></i>
+      <span>Private Charters</span>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Est. 2012 · Premium Travel House</span>
+      <h1 class="hero-headline" id="heroHeadline">
+        <span class="line-1">The World,</span>
+        <span class="line-2 gold-text">Curated for You.</span>
+      </h1>
+      <p class="hero-subline">
+        Bespoke expeditions crafted for those who demand the extraordinary.<br />
+        60+ countries. Zero compromises.
+      </p>
+      <div class="hero-actions">
+        <a href="#journeys" class="btn btn-gold">
+          <i class="fas fa-binoculars"></i> Explore Journeys
+        </a>
+        <a href="#inquiry" class="btn btn-ghost">
+          Design My Trip
+        </a>
+      </div>
+
+      <!-- Search bar -->
+      <div class="hero-search">
+        <div class="search-input-wrap">
+          <i class="fas fa-search search-icon-left"></i>
+          <input
+            type="text"
+            id="heroSearch"
+            placeholder="Where do you dream of going?"
+            autocomplete="off"
+          />
+          <div class="search-dropdown" id="searchDropdown">
+            <div class="search-item" data-dest="Maldives Private Atoll">
+              <i class="fas fa-umbrella-beach"></i>
+              <span>Maldives Private Atoll</span>
+              <em>Indian Ocean</em>
+            </div>
+            <div class="search-item" data-dest="Swiss Alps Chalet">
+              <i class="fas fa-mountain"></i>
+              <span>Swiss Alps Chalet</span>
+              <em>Europe</em>
+            </div>
+            <div class="search-item" data-dest="Kenya Safari Glamping">
+              <i class="fas fa-paw"></i>
+              <span>Kenya Safari Glamping</span>
+              <em>Africa</em>
+            </div>
+            <div class="search-item" data-dest="Santorini Villa Retreat">
+              <i class="fas fa-sun"></i>
+              <span>Santorini Villa Retreat</span>
+              <em>Europe</em>
+            </div>
+            <div class="search-item" data-dest="Patagonia Expedition">
+              <i class="fas fa-hiking"></i>
+              <span>Patagonia Expedition</span>
+              <em>South America</em>
+            </div>
+            <div class="search-item" data-dest="Bali Jungle Villa">
+              <i class="fas fa-spa"></i>
+              <span>Bali Jungle Villa</span>
+              <em>Southeast Asia</em>
+            </div>
+          </div>
+        </div>
+        <button class="search-btn" id="searchBtn">
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="hero-stats-strip">
+      <div class="hero-stat">
+        <span class="hstat-num">2,400+</span>
+        <span class="hstat-label">Journeys Crafted</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="hero-stat">
+        <span class="hstat-num">60+</span>
+        <span class="hstat-label">Countries</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="hero-stat">
+        <span class="hstat-num">98%</span>
+        <span class="hstat-label">Satisfaction</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="hero-stat">
+        <span class="hstat-num">12</span>
+        <span class="hstat-label">Years Elite</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MARQUEE DESTINATIONS ══════════════════ -->
+  <div class="dest-marquee">
+    <div class="marquee-track">
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=300&q=80&auto=format&fit=crop" alt="Maldives" loading="lazy" />
+        <span>Maldives</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=300&q=80&auto=format&fit=crop" alt="Santorini" loading="lazy" />
+        <span>Santorini</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=300&q=80&auto=format&fit=crop" alt="Kenya Safari" loading="lazy" />
+        <span>Kenya Safari</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=300&q=80&auto=format&fit=crop" alt="Swiss Alps" loading="lazy" />
+        <span>Swiss Alps</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=300&q=80&auto=format&fit=crop" alt="Bali" loading="lazy" />
+        <span>Bali Villas</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=300&q=80&auto=format&fit=crop" alt="Patagonia" loading="lazy" />
+        <span>Patagonia</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=300&q=80&auto=format&fit=crop" alt="Amalfi Coast" loading="lazy" />
+        <span>Amalfi Coast</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=300&q=80&auto=format&fit=crop" alt="Seychelles" loading="lazy" />
+        <span>Seychelles</span>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=300&q=80&auto=format&fit=crop" alt="Maldives" loading="lazy" />
+        <span>Maldives</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=300&q=80&auto=format&fit=crop" alt="Santorini" loading="lazy" />
+        <span>Santorini</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=300&q=80&auto=format&fit=crop" alt="Kenya Safari" loading="lazy" />
+        <span>Kenya Safari</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=300&q=80&auto=format&fit=crop" alt="Swiss Alps" loading="lazy" />
+        <span>Swiss Alps</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=300&q=80&auto=format&fit=crop" alt="Bali" loading="lazy" />
+        <span>Bali Villas</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=300&q=80&auto=format&fit=crop" alt="Patagonia" loading="lazy" />
+        <span>Patagonia</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=300&q=80&auto=format&fit=crop" alt="Amalfi Coast" loading="lazy" />
+        <span>Amalfi Coast</span>
+      </div>
+      <div class="marquee-item">
+        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=300&q=80&auto=format&fit=crop" alt="Seychelles" loading="lazy" />
+        <span>Seychelles</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ JOURNEYS / PACKAGES ══════════════════ -->
+  <section id="journeys" class="section journeys-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Curated Experiences</span>
+        <h2 class="section-title">Extraordinary <em>Journeys</em></h2>
+        <p class="section-sub">Each expedition is meticulously designed by our travel architects — no two are alike.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal">
+        <button class="ftab active" data-filter="all">All Journeys</button>
+        <button class="ftab" data-filter="island">Private Islands</button>
+        <button class="ftab" data-filter="adventure">Adventure</button>
+        <button class="ftab" data-filter="cultural">Cultural</button>
+        <button class="ftab" data-filter="honeymoon">Honeymoon</button>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="journeys-bento" id="journeysBento">
+
+        <!-- Card 1 — Large -->
+        <div class="journey-card card-large reveal" data-category="island">
+          <div class="jcard-img">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1200&q=85&auto=format&fit=crop" alt="Maldives Private Atoll" loading="lazy" />
+          </div>
+          <div class="jcard-overlay">
+            <div class="jcard-chip">Private Island</div>
+            <div class="jcard-info">
+              <h3>Maldives Private Atoll</h3>
+              <div class="jcard-meta">
+                <span><i class="fas fa-clock"></i> 7 Nights</span>
+                <span><i class="fas fa-star"></i> 5-Star Overwater Villa</span>
+              </div>
+              <div class="jcard-price-row">
+                <span class="jcard-from">From</span>
+                <span class="jcard-price">₹3,20,000 <small>/couple</small></span>
+              </div>
+              <button class="btn-discover" data-id="1">
+                Discover <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 — Tall -->
+        <div class="journey-card card-tall reveal" data-category="adventure">
+          <div class="jcard-img">
+            <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=800&q=85&auto=format&fit=crop" alt="Swiss Alps Chalet" loading="lazy" />
+          </div>
+          <div class="jcard-overlay">
+            <div class="jcard-chip chip-blue">Alpine</div>
+            <div class="jcard-info">
+              <h3>Swiss Alps Ski Chalet</h3>
+              <div class="jcard-meta">
+                <span><i class="fas fa-clock"></i> 5 Nights</span>
+                <span><i class="fas fa-snowflake"></i> Private Chalet</span>
+              </div>
+              <div class="jcard-price-row">
+                <span class="jcard-from">From</span>
+                <span class="jcard-price">₹5,80,000 <small>/couple</small></span>
+              </div>
+              <button class="btn-discover" data-id="2">
+                Discover <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 — Normal -->
+        <div class="journey-card reveal" data-category="adventure">
+          <div class="jcard-img">
+            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=85&auto=format&fit=crop" alt="Kenya Safari" loading="lazy" />
+          </div>
+          <div class="jcard-overlay">
+            <div class="jcard-chip chip-amber">Safari</div>
+            <div class="jcard-info">
+              <h3>Kenya Glamping Safari</h3>
+              <div class="jcard-meta">
+                <span><i class="fas fa-clock"></i> 6 Nights</span>
+                <span><i class="fas fa-paw"></i> Luxury Tented Camp</span>
+              </div>
+              <div class="jcard-price-row">
+                <span class="jcard-from">From</span>
+                <span class="jcard-price">₹4,50,000 <small>/couple</small></span>
+              </div>
+              <button class="btn-discover" data-id="3">
+                Discover <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 — Normal -->
+        <div class="journey-card reveal" data-category="honeymoon">
+          <div class="jcard-img">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=85&auto=format&fit=crop" alt="Santorini" loading="lazy" />
+          </div>
+          <div class="jcard-overlay">
+            <div class="jcard-chip chip-rose">Honeymoon</div>
+            <div class="jcard-info">
+              <h3>Santorini Villa Retreat</h3>
+              <div class="jcard-meta">
+                <span><i class="fas fa-clock"></i> 5 Nights</span>
+                <span><i class="fas fa-heart"></i> Cliff-top Villa</span>
+              </div>
+              <div class="jcard-price-row">
+                <span class="jcard-from">From</span>
+                <span class="jcard-price">₹4,10,000 <small>/couple</small></span>
+              </div>
+              <button class="btn-discover" data-id="4">
+                Discover <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 — Wide -->
+        <div class="journey-card card-wide reveal" data-category="adventure">
+          <div class="jcard-img">
+            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=85&auto=format&fit=crop" alt="Patagonia" loading="lazy" />
+          </div>
+          <div class="jcard-overlay">
+            <div class="jcard-chip chip-green">Expedition</div>
+            <div class="jcard-info">
+              <h3>Patagonia Wilderness Expedition</h3>
+              <div class="jcard-meta">
+                <span><i class="fas fa-clock"></i> 10 Nights</span>
+                <span><i class="fas fa-hiking"></i> Private Lodge</span>
+              </div>
+              <div class="jcard-price-row">
+                <span class="jcard-from">From</span>
+                <span class="jcard-price">₹7,20,000 <small>/couple</small></span>
+              </div>
+              <button class="btn-discover" data-id="5">
+                Discover <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 — Normal -->
+        <div class="journey-card reveal" data-category="cultural">
+          <div class="jcard-img">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=85&auto=format&fit=crop" alt="Bali" loading="lazy" />
+          </div>
+          <div class="jcard-overlay">
+            <div class="jcard-chip chip-purple">Cultural</div>
+            <div class="jcard-info">
+              <h3>Bali Private Jungle Retreat</h3>
+              <div class="jcard-meta">
+                <span><i class="fas fa-clock"></i> 8 Nights</span>
+                <span><i class="fas fa-spa"></i> Wellness & Culture</span>
+              </div>
+              <div class="jcard-price-row">
+                <span class="jcard-from">From</span>
+                <span class="jcard-price">₹2,80,000 <small>/couple</small></span>
+              </div>
+              <button class="btn-discover" data-id="6">
+                Discover <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end bento -->
+
+      <div class="journeys-cta reveal">
+        <p>Looking for something truly unique?</p>
+        <a href="#inquiry" class="btn btn-outline-gold">Design a Custom Journey <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ HOW IT WORKS ══════════════════ -->
+  <section id="process" class="section process-section">
+    <div class="process-bg-layer"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Our Process</span>
+        <h2 class="section-title">Crafted with <em>Precision</em></h2>
+        <p class="section-sub">From your first dream to your last sunset — we handle every detail.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fas fa-comments"></i></div>
+          <h4>Consult</h4>
+          <p>A dedicated VOYA Architect listens to your vision, travel style, and desires.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h4>Design</h4>
+          <p>We craft a bespoke itinerary, hand-selecting every villa, experience, and transfer.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fas fa-file-signature"></i></div>
+          <h4>Confirm</h4>
+          <p>Review and refine until every detail is perfect. Secure with a simple deposit.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">04</div>
+          <div class="step-icon"><i class="fas fa-globe"></i></div>
+          <h4>Journey</h4>
+          <p>Travel with confidence — your concierge is available 24/7 throughout your trip.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">05</div>
+          <div class="step-icon"><i class="fas fa-gem"></i></div>
+          <h4>Return</h4>
+          <p>Share your story. Your feedback shapes future extraordinary journeys.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TRUST METRICS ══════════════════ -->
+  <section class="section metrics-section">
+    <div class="metrics-overlay"></div>
+    <div class="metrics-bg"></div>
+    <div class="container metrics-inner">
+      <div class="metric-item reveal">
+        <span class="metric-num" data-target="2400">0</span><span class="metric-suffix">+</span>
+        <span class="metric-label">Journeys Crafted</span>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric-item reveal">
+        <span class="metric-num" data-target="98">0</span><span class="metric-suffix">%</span>
+        <span class="metric-label">Client Satisfaction</span>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric-item reveal">
+        <span class="metric-num" data-target="60">0</span><span class="metric-suffix">+</span>
+        <span class="metric-label">Countries Covered</span>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric-item reveal">
+        <span class="metric-num" data-target="12">0</span><span class="metric-suffix"></span>
+        <span class="metric-label">Years of Excellence</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ DESTINATION SHOWCASE ══════════════════ -->
+  <section id="destinations" class="section destinations-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Regions We Curate</span>
+        <h2 class="section-title">Our <em>Destinations</em></h2>
+        <p class="section-sub">From sun-drenched shores to frozen wilderness — the world is your canvas.</p>
+      </div>
+
+      <div class="dest-tabs reveal">
+        <button class="dest-tab active" data-region="asia">
+          <i class="fas fa-torii-gate"></i> Asia
+        </button>
+        <button class="dest-tab" data-region="europe">
+          <i class="fas fa-landmark"></i> Europe
+        </button>
+        <button class="dest-tab" data-region="africa">
+          <i class="fas fa-paw"></i> Africa
+        </button>
+        <button class="dest-tab" data-region="americas">
+          <i class="fas fa-mountain"></i> Americas
+        </button>
+      </div>
+
+      <div class="dest-showcase">
+        <!-- Asia -->
+        <div class="dest-panel active" id="panel-asia">
+          <div class="dest-panel-img">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1400&q=85&auto=format&fit=crop" alt="Bali, Asia" loading="lazy" />
+            <div class="panel-img-overlay"></div>
+          </div>
+          <div class="dest-panel-info">
+            <span class="panel-region">Asia Pacific</span>
+            <h3>Temples, Villas & Tropical Escapes</h3>
+            <p>From overwater bungalows in the Maldives to serene rice terraces in Bali — Asia Pacific offers unmatched diversity for the luxury traveler.</p>
+            <div class="panel-highlights">
+              <div class="panel-hl"><i class="fas fa-check"></i> Maldives Overwater Villas</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Bali Private Jungle Retreats</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Thailand Royal-Inspired Resorts</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Japan Ryokan Immersions</div>
+            </div>
+            <a href="#inquiry" class="btn btn-gold-sm">Request an Asia Package</a>
+          </div>
+        </div>
+
+        <!-- Europe -->
+        <div class="dest-panel" id="panel-europe">
+          <div class="dest-panel-img">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1400&q=85&auto=format&fit=crop" alt="Santorini, Europe" loading="lazy" />
+            <div class="panel-img-overlay"></div>
+          </div>
+          <div class="dest-panel-info">
+            <span class="panel-region">Europe</span>
+            <h3>Châteaux, Cliffs & Cobblestones</h3>
+            <p>Traverse ancient cities by private car, sip wine at Tuscan vineyard estates, or ski pristine Austrian slopes — Europe's luxury is timeless.</p>
+            <div class="panel-highlights">
+              <div class="panel-hl"><i class="fas fa-check"></i> Santorini Cliff-top Villas</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Swiss Alpine Private Chalets</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> French Riviera Superyacht</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Tuscany Private Estate Stays</div>
+            </div>
+            <a href="#inquiry" class="btn btn-gold-sm">Request a Europe Package</a>
+          </div>
+        </div>
+
+        <!-- Africa -->
+        <div class="dest-panel" id="panel-africa">
+          <div class="dest-panel-img">
+            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1400&q=85&auto=format&fit=crop" alt="Kenya Safari, Africa" loading="lazy" />
+            <div class="panel-img-overlay"></div>
+          </div>
+          <div class="dest-panel-info">
+            <span class="panel-region">Africa</span>
+            <h3>Untamed Luxury in the Wild</h3>
+            <p>Witness the Great Migration from a private tented camp, or sip sundowners on your personal deck as the savannah turns golden at dusk.</p>
+            <div class="panel-highlights">
+              <div class="panel-hl"><i class="fas fa-check"></i> Kenya Private Game Reserves</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Tanzania Serengeti Glamping</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> South Africa Wine Country</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Zanzibar Beach Villas</div>
+            </div>
+            <a href="#inquiry" class="btn btn-gold-sm">Request an Africa Package</a>
+          </div>
+        </div>
+
+        <!-- Americas -->
+        <div class="dest-panel" id="panel-americas">
+          <div class="dest-panel-img">
+            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1400&q=85&auto=format&fit=crop" alt="Patagonia, Americas" loading="lazy" />
+            <div class="panel-img-overlay"></div>
+          </div>
+          <div class="dest-panel-info">
+            <span class="panel-region">The Americas</span>
+            <h3>From Glaciers to Rainforests</h3>
+            <p>Trek the dramatic spires of Patagonia, glide down the Amazon aboard a private river yacht, or discover ancient Incan ruins at golden hour.</p>
+            <div class="panel-highlights">
+              <div class="panel-hl"><i class="fas fa-check"></i> Patagonia Wilderness Lodges</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Galápagos Private Cruise</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Peru Machu Picchu Exclusive</div>
+              <div class="panel-hl"><i class="fas fa-check"></i> Caribbean Private Island</div>
+            </div>
+            <a href="#inquiry" class="btn btn-gold-sm">Request an Americas Package</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TESTIMONIALS ══════════════════ -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Traveler Stories</span>
+        <h2 class="section-title">Words from Our <em>Voyagers</em></h2>
+      </div>
+
+      <div class="testi-carousel" id="testiCarousel">
+        <!-- Testimonial 1 -->
+        <div class="testi-slide active">
+          <div class="testi-quote-mark">&ldquo;</div>
+          <p class="testi-text">VOYA didn't just plan a holiday — they crafted a memory that will last a lifetime. Our private atoll in the Maldives was beyond anything I could have imagined. The butler knew our preferences before we even arrived.</p>
+          <div class="testi-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span class="testi-trip-tag">Maldives Private Atoll</span>
+          </div>
+          <div class="testi-client">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #d4af37, #c89b2a);">A</div>
+            <div>
+              <strong>Arjun & Meera Kapoor</strong>
+              <span>Mumbai · Anniversary Retreat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testi-slide">
+          <div class="testi-quote-mark">&ldquo;</div>
+          <p class="testi-text">The Kenya glamping safari was extraordinary. Waking up to the sound of lions, being served breakfast as giraffes grazed 200 meters away — VOYA made the impossible feel effortless. Truly world-class.</p>
+          <div class="testi-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span class="testi-trip-tag">Kenya Safari Glamping</span>
+          </div>
+          <div class="testi-client">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #4a7c59, #2d5a3d);">S</div>
+            <div>
+              <strong>Siddharth Reddy</strong>
+              <span>Hyderabad · Adventure Travel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testi-slide">
+          <div class="testi-quote-mark">&ldquo;</div>
+          <p class="testi-text">From the caldera-view villa in Santorini to the champagne waiting upon arrival — every moment was a performance of luxury. VOYA understands what wealthy travel actually means. Impeccable.</p>
+          <div class="testi-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span class="testi-trip-tag">Santorini Villa Retreat</span>
+          </div>
+          <div class="testi-client">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #7b5fa8, #5a3d8c);">P</div>
+            <div>
+              <strong>Pritha & Vikram Sharma</strong>
+              <span>Delhi · Honeymoon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="testi-slide">
+          <div class="testi-quote-mark">&ldquo;</div>
+          <p class="testi-text">The Patagonia expedition was the adventure of a lifetime. Private lodge, expert naturalist guide, helicopter transfers over the glaciers — VOYA accounted for every detail so we could be fully present in the moment.</p>
+          <div class="testi-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span class="testi-trip-tag">Patagonia Expedition</span>
+          </div>
+          <div class="testi-client">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #c47a35, #a0602a);">R</div>
+            <div>
+              <strong>Rohan Mehta</strong>
+              <span>Bengaluru · Solo Expedition</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-controls">
+        <button class="testi-btn" id="testiPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="testi-dots" id="testiDots">
+          <button class="testi-dot active" data-idx="0"></button>
+          <button class="testi-dot" data-idx="1"></button>
+          <button class="testi-dot" data-idx="2"></button>
+          <button class="testi-dot" data-idx="3"></button>
+        </div>
+        <button class="testi-btn" id="testiNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MEMBERSHIP / VIP ══════════════════ -->
+  <section id="membership" class="section membership-section">
+    <div class="member-bg-glow"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Exclusive Access</span>
+        <h2 class="section-title">VOYA <em>Elite</em> Membership</h2>
+        <p class="section-sub">Join a circle of extraordinary travelers. Unlock privileges reserved for a select few.</p>
+      </div>
+
+      <div class="membership-tiers reveal">
+        <!-- Tier 1 -->
+        <div class="tier-card">
+          <div class="tier-header">
+            <div class="tier-icon"><i class="fas fa-compass"></i></div>
+            <h4 class="tier-name">Explorer</h4>
+            <div class="tier-price">Complimentary</div>
+            <p class="tier-desc">Your gateway to the VOYA world.</p>
+          </div>
+          <ul class="tier-perks">
+            <li><i class="fas fa-check"></i> Access to all standard packages</li>
+            <li><i class="fas fa-check"></i> Email concierge support</li>
+            <li><i class="fas fa-check"></i> Curated destination newsletters</li>
+            <li><i class="fas fa-check"></i> Priority inquiry response (48 hrs)</li>
+            <li class="perk-muted"><i class="fas fa-times"></i> Priority booking windows</li>
+            <li class="perk-muted"><i class="fas fa-times"></i> Dedicated travel architect</li>
+            <li class="perk-muted"><i class="fas fa-times"></i> Arrival welcome gifts</li>
+          </ul>
+          <a href="#inquiry" class="tier-btn tier-btn-outline">Get Started</a>
+        </div>
+
+        <!-- Tier 2 — Featured -->
+        <div class="tier-card tier-featured">
+          <div class="tier-badge-tag">Most Popular</div>
+          <div class="tier-header">
+            <div class="tier-icon"><i class="fas fa-crown"></i></div>
+            <h4 class="tier-name">Voyager</h4>
+            <div class="tier-price">₹25,000 <span>/year</span></div>
+            <p class="tier-desc">For the seasoned luxury traveler.</p>
+          </div>
+          <ul class="tier-perks">
+            <li><i class="fas fa-check"></i> All Explorer benefits</li>
+            <li><i class="fas fa-check"></i> Dedicated travel architect</li>
+            <li><i class="fas fa-check"></i> Priority booking (7-day window)</li>
+            <li><i class="fas fa-check"></i> Arrival welcome amenities</li>
+            <li><i class="fas fa-check"></i> 5% off all journeys</li>
+            <li><i class="fas fa-check"></i> 24/7 WhatsApp concierge</li>
+            <li class="perk-muted"><i class="fas fa-times"></i> Private jet coordination</li>
+          </ul>
+          <a href="#inquiry" class="tier-btn tier-btn-gold">Join Voyager</a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="tier-card">
+          <div class="tier-header">
+            <div class="tier-icon"><i class="fas fa-gem"></i></div>
+            <h4 class="tier-name">Luminary</h4>
+            <div class="tier-price">₹75,000 <span>/year</span></div>
+            <p class="tier-desc">The pinnacle of travel luxury.</p>
+          </div>
+          <ul class="tier-perks">
+            <li><i class="fas fa-check"></i> All Voyager benefits</li>
+            <li><i class="fas fa-check"></i> Private jet & helicopter coordination</li>
+            <li><i class="fas fa-check"></i> Early access to exclusive drops</li>
+            <li><i class="fas fa-check"></i> 10% off all journeys</li>
+            <li><i class="fas fa-check"></i> Personalized gift hamper</li>
+            <li><i class="fas fa-check"></i> Exclusive members-only events</li>
+            <li><i class="fas fa-check"></i> Annual lifestyle review call</li>
+          </ul>
+          <a href="#inquiry" class="tier-btn tier-btn-outline">Join Luminary</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ INQUIRY — MULTI-STEP FORM ══════════════════ -->
+  <section id="inquiry" class="section inquiry-section">
+    <div class="inquiry-bg-img">
+      <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=1920&q=85&auto=format&fit=crop" alt="Luxury travel" loading="lazy" />
+    </div>
+    <div class="inquiry-overlay"></div>
+    <div class="container inquiry-inner">
+      <div class="inquiry-header reveal">
+        <span class="section-eyebrow tag-light">Bespoke Planning</span>
+        <h2 class="section-title light-title">Design Your Perfect <em>Journey</em></h2>
+        <p class="section-sub light-sub">Our travel architects will create an itinerary exclusively for you — at no obligation.</p>
+      </div>
+
+      <div class="form-card reveal">
+        <!-- Progress bar -->
+        <div class="form-progress">
+          <div class="form-step-indicator" id="formStepIndicator">
+            <div class="fstep active" data-step="1">
+              <div class="fstep-circle">1</div>
+              <span>Destination</span>
+            </div>
+            <div class="fstep-line"></div>
+            <div class="fstep" data-step="2">
+              <div class="fstep-circle">2</div>
+              <span>Dates</span>
+            </div>
+            <div class="fstep-line"></div>
+            <div class="fstep" data-step="3">
+              <div class="fstep-circle">3</div>
+              <span>Style</span>
+            </div>
+            <div class="fstep-line"></div>
+            <div class="fstep" data-step="4">
+              <div class="fstep-circle">4</div>
+              <span>Contact</span>
+            </div>
+          </div>
+          <div class="form-progress-bar-wrap">
+            <div class="form-progress-bar-fill" id="formProgressFill" style="width: 25%"></div>
+          </div>
+        </div>
+
+        <form id="voyaForm" novalidate>
+          <!-- Step 1: Destination -->
+          <div class="form-step active" id="fstep1">
+            <h4>Where would you like to go?</h4>
+            <p class="step-hint">Select a region or type a specific destination.</p>
+            <div class="dest-chips">
+              <label class="dest-chip">
+                <input type="radio" name="region" value="Asia Pacific" />
+                <span><i class="fas fa-torii-gate"></i> Asia Pacific</span>
+              </label>
+              <label class="dest-chip">
+                <input type="radio" name="region" value="Europe" />
+                <span><i class="fas fa-landmark"></i> Europe</span>
+              </label>
+              <label class="dest-chip">
+                <input type="radio" name="region" value="Africa" />
+                <span><i class="fas fa-paw"></i> Africa</span>
+              </label>
+              <label class="dest-chip">
+                <input type="radio" name="region" value="Americas" />
+                <span><i class="fas fa-mountain"></i> Americas</span>
+              </label>
+              <label class="dest-chip">
+                <input type="radio" name="region" value="Multi-Region" />
+                <span><i class="fas fa-globe"></i> Multi-Region</span>
+              </label>
+            </div>
+            <div class="form-group">
+              <label for="specificDest">Specific destination or experience (optional)</label>
+              <input type="text" id="specificDest" name="specificDest" placeholder="e.g. Maldives overwater villa, Kenya safari…" />
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn-next" id="next1">Next: Dates <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 2: Dates & Headcount -->
+          <div class="form-step" id="fstep2">
+            <h4>When & How Many?</h4>
+            <p class="step-hint">We'll ensure availability and curate seasonal experiences.</p>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="travelFrom">Departure Date</label>
+                <input type="date" id="travelFrom" name="travelFrom" required />
+              </div>
+              <div class="form-group">
+                <label for="travelDuration">Duration</label>
+                <select id="travelDuration" name="travelDuration">
+                  <option value="">Select duration…</option>
+                  <option>3–5 Nights</option>
+                  <option>5–7 Nights</option>
+                  <option>7–10 Nights</option>
+                  <option>10–14 Nights</option>
+                  <option>14+ Nights</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="travelers">Number of Travelers</label>
+                <input type="number" id="travelers" name="travelers" placeholder="e.g. 2" min="1" max="20" />
+              </div>
+              <div class="form-group">
+                <label for="travelType">Travel Type</label>
+                <select id="travelType" name="travelType">
+                  <option value="">Select type…</option>
+                  <option>Couple / Honeymoon</option>
+                  <option>Family</option>
+                  <option>Solo</option>
+                  <option>Group of Friends</option>
+                  <option>Corporate</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn-prev" id="prev2"><i class="fas fa-arrow-left"></i> Back</button>
+              <button type="button" class="btn-next" id="next2">Next: Style <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 3: Budget & Style -->
+          <div class="form-step" id="fstep3">
+            <h4>Budget & Travel Style</h4>
+            <p class="step-hint">Help us understand your expectations.</p>
+            <div class="form-group">
+              <label>Budget Range (per couple)</label>
+              <div class="budget-options">
+                <label class="budget-opt">
+                  <input type="radio" name="budget" value="1L-2L" />
+                  <span>₹1L – ₹2L</span>
+                </label>
+                <label class="budget-opt">
+                  <input type="radio" name="budget" value="2L-4L" />
+                  <span>₹2L – ₹4L</span>
+                </label>
+                <label class="budget-opt">
+                  <input type="radio" name="budget" value="4L-8L" />
+                  <span>₹4L – ₹8L</span>
+                </label>
+                <label class="budget-opt">
+                  <input type="radio" name="budget" value="8L+" />
+                  <span>₹8L+</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="travelStyle">Travel Style</label>
+              <select id="travelStyle" name="travelStyle">
+                <option value="">Select style…</option>
+                <option>Relaxation & Wellness</option>
+                <option>Adventure & Exploration</option>
+                <option>Cultural Immersion</option>
+                <option>Luxury & Indulgence</option>
+                <option>Blend of Everything</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="extraNotes">Special Requests or Notes</label>
+              <textarea id="extraNotes" name="extraNotes" rows="3" placeholder="Anniversary celebration, dietary needs, accessibility, private jet preference…"></textarea>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn-prev" id="prev3"><i class="fas fa-arrow-left"></i> Back</button>
+              <button type="button" class="btn-next" id="next3">Next: Contact <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 4: Contact -->
+          <div class="form-step" id="fstep4">
+            <h4>How Shall We Reach You?</h4>
+            <p class="step-hint">Your details are private and never shared.</p>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your name" required />
+                <span class="ferr" id="nameErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="contactPhone" name="contactPhone" placeholder="+91 98765 43210" required />
+                <span class="ferr" id="phoneErr"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address <span class="req">*</span></label>
+              <input type="email" id="contactEmail" name="contactEmail" placeholder="you@example.com" required />
+              <span class="ferr" id="emailErr"></span>
+            </div>
+            <div class="form-nav form-nav-final">
+              <button type="button" class="btn-prev" id="prev4"><i class="fas fa-arrow-left"></i> Back</button>
+              <button type="submit" class="btn-submit" id="submitBtn">
+                <i class="fas fa-paper-plane"></i> Send to VOYA Architects
+              </button>
+            </div>
+            <div class="form-privacy">
+              <i class="fas fa-lock"></i> Your information is fully private and secure.
+            </div>
+          </div>
+
+          <!-- Success -->
+          <div class="form-success-msg" id="formSuccessMsg" role="alert" aria-live="polite">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Your inquiry has been received.</h3>
+            <p>A VOYA travel architect will contact you within <strong>12 hours</strong> to begin crafting your journey.</p>
+            <a href="https://wa.me/919876543210?text=Hello+VOYA,+I+would+like+to+discuss+a+luxury+travel+package." target="_blank" class="btn btn-whatsapp-dark">
+              <i class="fab fa-whatsapp"></i> Continue on WhatsApp
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#hero" class="footer-logo"><span class="logo-v">V</span><span>OYA</span></a>
+          <p>Ultra-luxury travel, architected for those who seek the world's finest experiences. No off-the-shelf packages. Only extraordinary journeys.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Journeys</h5>
+          <ul>
+            <li><a href="#journeys">Private Islands</a></li>
+            <li><a href="#journeys">Safari Glamping</a></li>
+            <li><a href="#journeys">Alpine Chalets</a></li>
+            <li><a href="#journeys">Honeymoon Packages</a></li>
+            <li><a href="#journeys">Expedition Tours</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Destinations</h5>
+          <ul>
+            <li><a href="#destinations">Asia Pacific</a></li>
+            <li><a href="#destinations">Europe</a></li>
+            <li><a href="#destinations">Africa</a></li>
+            <li><a href="#destinations">The Americas</a></li>
+            <li><a href="#destinations">Middle East</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter-col">
+          <h5>Insider Dispatches</h5>
+          <p>Exclusive travel intelligence, private deals, and hidden gems — for VOYA readers only.</p>
+          <form class="footer-newsletter" id="newsletterForm">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+          </form>
+          <div class="newsletter-ok" id="newsletterOk">You're on the list. ✦</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-partners">
+      <div class="container">
+        <span class="partner-label">Trusted by travelers from</span>
+        <div class="partner-cities">
+          <span>Mumbai</span> <span class="sep">·</span>
+          <span>Delhi</span> <span class="sep">·</span>
+          <span>Bengaluru</span> <span class="sep">·</span>
+          <span>Hyderabad</span> <span class="sep">·</span>
+          <span>Singapore</span> <span class="sep">·</span>
+          <span>Dubai</span> <span class="sep">·</span>
+          <span>London</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 VOYA Luxury Expeditions. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════ FLOATING BUTTONS ══════════════════ -->
+  <a href="https://wa.me/919876543210?text=Hello+VOYA,+I+want+to+plan+a+luxury+trip." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Plan Your Trip</span>
+  </a>
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ══════════════════ JOURNEY DETAIL MODAL ══════════════════ -->
+  <div class="voya-modal-overlay" id="voyaModalOverlay" role="dialog" aria-modal="true" aria-label="Journey details">
+    <div class="voya-modal" id="voyaModal">
+      <button class="voya-modal-close" id="voyaModalClose" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="voya-modal-content" id="voyaModalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
